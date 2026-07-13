@@ -1,10 +1,5 @@
 <h1>Hi, I'm Michalina Gers 👋</h1>
-<p>Aspiring software engineer, with a keen interest in artificial intelligence. Currently working on expanding my portfolio.</p>
-
-<h1>I am currently learning:</h1>
-<ul>
-  <li>Mobile Applications</li>
-</ul>
+<p>Aspiring AI engineer. Currently working on expanding my portfolio.</p>
 
 <h1>Technologies</h1>
 
