@@ -1,5 +1,5 @@
 <h1>Hi, I'm Michalina Gers 👋</h1>
-<p>Aspiring AI engineer. Currently working on expanding my portfolio and completing my Masters degree.</p>
+<p>Aspiring AI & ML engineer. Currently working on expanding my portfolio and completing my Masters degree.</p>
 
 <h1>Technologies</h1>
 
